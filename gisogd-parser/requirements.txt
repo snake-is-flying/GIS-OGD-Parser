@@ -1,0 +1,6 @@
+websocket-client>=1.8,<2
+pyshp==2.3.1
+pyproj>=3.8,<4; sys_platform == "win32" and platform_machine == "ARM64"
+shapely>=2.2,<3; sys_platform == "win32" and platform_machine == "ARM64"
+pyproj>=3.7.1,<4; sys_platform != "win32" or platform_machine != "ARM64"
+shapely>=2.1.2,<3; sys_platform != "win32" or platform_machine != "ARM64"
